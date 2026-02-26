@@ -13,7 +13,7 @@ from telegram.ext import (
 
 # ================= CONFIG =================
 
-TOKEN = os.getenv("bot_token")
+TOKEN = "8549652169:AAGKUZALL5V8VFUGrxobkaFxILDqynhDO3M"
 OWNER_ID = 6020796284  # Your Telegram ID
 
 # ================= DATABASE =================
